@@ -1,0 +1,50 @@
+name: 使用反馈 · Beta feedback
+description: 报告问题或提出建议 · Report an issue or tell us what could feel better
+title: "[Beta 1] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里的内容公开可见。截图请遮住个人信息，不要提交账号、密钥、歌曲、完整日志或设置文件。
+        Reports are public. Redact personal details and keep credentials, music, logs and configuration files private.
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及功能 · Area
+      options:
+        - 启动或更新 · Startup or update
+        - 播放或搜索 · Playback or search
+        - 设备与操作 · Device controls
+        - 伙伴与耳机 · Companions and headphones
+        - 外观与动效 · Appearance and Mood
+        - 歌词 · Lyrics
+        - 流畅度 · Performance
+        - 建议或其他 · Suggestion or other
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: 使用环境 · Setup
+      description: 测试版本、Windows 版本、机型和音乐来源。卡顿时也请写显卡型号和画质。
+      placeholder: Beta 1 · Windows 11 · Walkman · Spotify
+  - type: textarea
+    id: experience
+    attributes:
+      label: 当时怎么操作，发生了什么？ · What did you try and what happened?
+      description: 建议也可以直接写。能复现的问题请列出步骤。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你希望怎样改进？ · What would you like to happen?
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: 出现频率 · Frequency
+      options:
+        - 每次 · Always
+        - 偶尔 · Sometimes
+        - 一次 · Once
+        - 不适用 · Not applicable

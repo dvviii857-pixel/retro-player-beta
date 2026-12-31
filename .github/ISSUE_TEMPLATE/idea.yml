@@ -1,0 +1,23 @@
+name: 功能建议 · Suggest a feature
+description: 聊聊你想怎样听歌 · Tell us how you would like to listen
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里公开可见。请勿上传音乐、账号、凭据、个人配置或未经遮挡的截图。
+        This is public. Keep music, accounts, credentials, private settings and unredacted screenshots out of your report.
+  - type: textarea
+    id: situation
+    attributes:
+      label: 使用场景 · When would you use it?
+      description: 你在用什么设备、音源或伙伴？现在有什么不方便？ · Which device, source or companion do you use? What gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 希望怎样改进？ · What change would help?
+      description: 请描述你想怎么操作，以及希望看到或听到什么。 · Describe the interaction and what you would like to see or hear.
+    validations:
+      required: true

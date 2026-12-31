@@ -1,44 +1,57 @@
-# Retro Player · Public Beta 1
+简体中文　/　[English](README.en.md)　 · 　[使用指南](docs/guide.zh-CN.md)　 · 　[版本记录](CHANGELOG.md)　 · 　[反馈问题](https://github.com/dvviii857-pixel/retro-player-beta/issues/new?template=feedback.yml)
 
-把一台可以操作的 3D 随身听放在 Windows 桌面上。按下播放、转动设备、把耳机交给伙伴，看看它怎样跟着音乐动起来。
+# Retro Player
 
-**[下载 Windows x64 体验包](https://github.com/dvviii857-pixel/retro-player-beta/releases/download/beta-20261231.1/RetroPlayer-beta-20261231.1-x64.zip)**　·　[提交反馈](https://github.com/dvviii857-pixel/retro-player-beta/issues/new?template=feedback.yml)　·　[查看全部版本](https://github.com/dvviii857-pixel/retro-player-beta/releases)
+**每首歌，都可以有自己的样子。**
 
-本轮测试统一于 **2027-01-31 18:55（北京时间 UTC+8）** 结束。晚加入、重装或更新都沿用同一截止时间。到期后程序会退出，音乐与本机设置会保留。
+Retro Player 是一台放在 Windows 桌面上的 3D 随身听。选首歌，看专辑封面变成一盒磁带，按下 **PLAY**。也可以换成 iPod，拨动转盘，把耳机递给身边的小猫。
 
-## 第一次使用
+**[下载 Windows x64 公开测试版 1](https://github.com/dvviii857-pixel/retro-player-beta/releases/download/beta-20261231.1/RetroPlayer-beta-20261231.1-x64.zip)**　 · 　[中文宣传片](https://github.com/dvviii857-pixel/retro-player-beta/releases/download/beta-20261231.1/RetroPlayer-Film-ZH.mp4)　 · 　[English film](https://github.com/dvviii857-pixel/retro-player-beta/releases/download/beta-20261231.1/RetroPlayer-Film-EN.mp4)
 
-1. 在 Windows 10 或 11 的 64 位电脑上解压整个 ZIP，打开 **RetroBeta.exe**。保留同目录的 DLL、配置文件和 sound 文件夹。需要 .NET Framework 4.8 和支持 Direct3D 11 的显卡。
-2. 跟着初次教程走一遍，或进入「音乐来源」。想先试手感，点下方的「按键试听」，不需要先放音乐。
-3. 选本地音乐时，点「音乐文件夹」，放入自己有权使用的音频，再选「本地音乐」或在设置里重新扫描。也可以连接已安装的网易云音乐、QQ 音乐或 Spotify 桌面客户端。可用控制取决于客户端、账号和授权状态。包内没有歌曲。
-4. 点桌面机身，按 **Ctrl + E** 打开主界面。在 Device 里选 Walkman 或 iPod，在 Partner 里选机器人、复古小猫或千早爱音。需要帮助时按 **F1**。
+<p align="center">
+  <img src="assets/walkman.png" width="43%" alt="蓝色 Walkman，磁带上显示正在播放的专辑">
+  <img src="assets/ipod.png" width="37%" alt="银色 iPod，带可操作的转盘">
+</p>
 
-**试试新灯光**　打开「外观 → 灯光」，切换棚拍和柔光。转动 iPod 看铝壳和中央键的高光，再转动 Walkman 看磁带窗的反光。初次使用已选择超高精度和棚拍，自动适配性能已开启。电脑有压力时可以在设置中选「日常」。
+## 从一首喜欢的歌开始
 
-若看不到这两档灯光，选「超高精度」、经典模式、原色和默认或金属机身。Mood 和其他材质保留各自的光效。自定义编辑、设备导入与新增伙伴暂未开放。
+**把歌单摆成一排磁带。** 在 Walkman 上按 **LIBRARY**，悬停看清封面，搜索歌曲、专辑或歌手。换到 iPod，按 **MENU** 打开音乐库，在「正在播放」界面绕转盘拖动就能调音量。
 
-## 希望你试试
+**给这首歌留一束光。** 让机身跟着封面换色，转动铝壳，看看棚拍和柔光下高光的变化。为这首歌保存配色、设备和灯光，下次再听就能回到这一幕。打开 **Mood**，试试跟着节拍起伏的水波和灯阵。
 
-- 从磁带机切到转盘播放器，找到一首歌并调整音量。哪一步最需要提示？
-- 给伙伴戴上耳机，再切歌。动作和音乐合拍吗？
-- 试着把机身缩小、拖到屏幕边缘，或让控件自动隐藏。有没有模糊、遮挡、误点或卡顿？
+**把耳机递给桌面伙伴。** 在 **Device** 旁边选 **Partner**，把耳机拖过去。摸摸复古小猫的头，看它挥爪，或等小机器人听到副歌时换个表情。千早爱音有自己的动作和声音。
 
-[提交问题或建议](https://github.com/dvviii857-pixel/retro-player-beta/issues/new?template=feedback.yml) 时，写下操作步骤、期望和实际结果。GitHub Issues 是公开的，请先遮住账号、头像、个人路径和通知。请勿上传音乐、密钥、授权文件、完整日志或个人配置。
+<p align="center">
+  <img src="assets/robot.png" width="23%" alt="戴耳机的小机器人">
+  <img src="assets/cat.png" width="23%" alt="戴耳机的像素小猫">
+  <img src="assets/anon.png" width="23%" alt="千早爱音">
+</p>
 
-## 更新
+**回去工作，音乐继续。** 把播放器缩到屏幕边缘，随时切歌。需要歌词时按 **Y**，想找下一首时按 **Ctrl + F**。本地音乐、网易云音乐、QQ 音乐和 Spotify 都可以从「音乐来源」切换。
 
-播放器启动后及运行期间会向 GitHub 查询版本。也可以点「设置 → 检查更新」。检查更新不会上传本地歌曲、歌词或配置。收到提示后，退出旧 Beta，把新 ZIP 解压到新文件夹，再运行 RetroBeta.exe。请勿覆盖正式版。
+## 产品短片 · rooob
 
-本轮 Beta 设置、播放记录及本地音乐目录保存在当前 Windows 用户的 **%LOCALAPPDATA%\RetroPlayerBeta\20261231\Data** 下。同一轮的修复版沿用此目录。删除数据目录前请先备份放入的音乐。
+[下载中文完整版](https://github.com/dvviii857-pixel/retro-player-beta/releases/download/beta-20261231.1/RetroPlayer-Film-ZH.mp4)　 · 　[Download the English film](https://github.com/dvviii857-pixel/retro-player-beta/releases/download/beta-20261231.1/RetroPlayer-Film-EN.mp4)　 · 　各 3 分 25 秒，MP4，720p60，可选字幕
 
-## English
+| 时间 | 画面 |
+| --- | --- |
+| 00:07 | 封面翻成磁带，装带，按下播放 |
+| 00:59 | 从封面取色，给这首歌保存专属灯光 |
+| 01:34 | Mood 切换雨幕、灯阵和水波 |
+| 02:00 | 把耳机递给伙伴 |
+| 02:30 | 自己建模一台唱机，设计播放和暂停时唱臂的动作 |
+| 02:48 | 像素小猫跟拍，点箭头切换到千早爱音 |
 
-**[Download for Windows x64](https://github.com/dvviii857-pixel/retro-player-beta/releases/download/beta-20261231.1/RetroPlayer-beta-20261231.1-x64.zip)** · [Share feedback](https://github.com/dvviii857-pixel/retro-player-beta/issues/new?template=feedback.yml)
+> **本轮开放范围**　两台设备和三位伙伴都能体验。片中的贴纸编辑、自制播放器与伙伴导入、动画编排属于创作功能预览，本轮暂未开放。
 
-Unzip the entire archive and run **RetroBeta.exe** on Windows 10 or 11 with .NET Framework 4.8 and Direct3D 11. Select English on the music source screen. Try the mechanical controls, connect a supported desktop music app, or add your own tracks using the music folder. Streaming controls depend on your account, permissions and desktop client.
+## 第一次打开
 
-Click the player and press **Ctrl + E** to switch devices or choose one of three companions. Under Appearance → Lighting, compare Studio and Softbox on the default metal finish in Ultra quality with Classic mode. Try a lower quality setting if needed. Mood and special materials use their own lighting. Custom editing and adding new devices or companions are closed during this beta.
+1. 在 Windows 10 或 11 x64 上[下载体验包](https://github.com/dvviii857-pixel/retro-player-beta/releases/download/beta-20261231.1/RetroPlayer-beta-20261231.1-x64.zip)，完整解压，运行 **RetroBeta.exe**。需要 .NET Framework 4.8 和支持 Direct3D 11 的显卡。
+2. 选「音乐来源」。可以先点「按键试听」，也可以把自己的歌曲放进「音乐文件夹」，选「本地音乐」。在线音源需要对应客户端，歌单和控制能力取决于账号、授权及客户端版本。
+3. 单击机身，按 **Ctrl + E** 选设备和伙伴。双击机身调配色，按 **F1** 查看帮助。
 
-Every build in this test ends on **2027-01-31 18:55 (UTC+8)**. Updates are announced in the app. Exit the previous beta and unzip each update into a fresh folder. Your beta settings and local playback history carry over. Reports are public. Remove personal details from screenshots and never attach credentials or music files.
+**本轮测试截止至 2027-01-31 18:55（北京时间，UTC+8）。** 同一轮更新沿用这个截止时间。到期后程序会退出，保留音乐和本机设置。
 
-This repository hosts public test builds and feedback. It contains no development project or editable models.
+[安装、音源与常见问题](docs/guide.zh-CN.md)　 · 　[下载校验文件](https://github.com/dvviii857-pixel/retro-player-beta/releases/download/beta-20261231.1/SHA256.txt)　 · 　[全部版本](https://github.com/dvviii857-pixel/retro-player-beta/releases)　 · 　[提出建议](https://github.com/dvviii857-pixel/retro-player-beta/issues/new?template=idea.yml)
+
+此仓库用于分发公开测试包和收集反馈。安装包不含歌曲，开发源码及可编辑模型未公开。提交 [Issue](https://github.com/dvviii857-pixel/retro-player-beta/issues) 前请遮住截图中的账号、路径和通知。
